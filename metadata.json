@@ -1,0 +1,6 @@
+{
+  "name": "Lumina Studio",
+  "description": "AI-powered face filter studio for real-time camera tracking, photo and video editing, virtual backgrounds, makeup, stickers, and Gemini-powered custom looks.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
